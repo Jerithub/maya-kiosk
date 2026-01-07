@@ -5,11 +5,15 @@
   "main": "index.html",
   "scripts": {
     "start": "npx serve",
-    "generate-audio": "node scripts/generate-audio.js"
+    "generate-audio": "node scripts/generate-audio.js",
+    "generate-audio:elevenlabs": "node scripts/generate-audio-elevenlabs.js"
   },
   "keywords": ["kiosk", "voice", "education", "information"],
   "author": "",
   "license": "MIT",
+  "dependencies": {
+    "node-fetch": "^2.7.0"
+  },
   "devDependencies": {
     "@google-cloud/text-to-speech": "^5.0.0"
   }

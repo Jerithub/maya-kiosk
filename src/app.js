@@ -237,10 +237,8 @@ function handleUserInput(transcript) {
   // Display response
   displayResponse(response);
 
-  // Play voice
-  if (response.response.audioUrl) {
-    voiceOutput.play(response.response.audioUrl);
-  }
+  // Play voice using speechSynthesis
+  voiceOutput.play(response.response.text);
 
   // Add to history
   stateManager.addToHistory('assistant', response.response.text, intent);
@@ -257,12 +255,8 @@ function displayResponse(faqData) {
   // Update response text
   responseText.textContent = faqData.response.text;
 
-  // Show playback controls if audio is available
-  if (faqData.response.audioUrl) {
-    playbackControls.classList.remove('hidden');
-  } else {
-    playbackControls.classList.add('hidden');
-  }
+  // Always show playback controls (speechSynthesis is built-in)
+  playbackControls.classList.remove('hidden');
 
   // Update suggested actions
   renderSuggestedActions(faqData.followUpActions);
@@ -297,9 +291,8 @@ function handleSuggestedAction(intent) {
   const response = intentMatcher.getResponse(intent);
   displayResponse(response);
 
-  if (response.response.audioUrl) {
-    voiceOutput.play(response.response.audioUrl);
-  }
+  // Play voice using speechSynthesis
+  voiceOutput.play(response.response.text);
 
   stateManager.updateTopic(intent);
   stateManager.addToHistory('user', `[Button: ${intent}]`);
