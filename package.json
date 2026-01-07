@@ -1,0 +1,16 @@
+{
+  "name": "maya-kiosk",
+  "version": "1.0.0-prototype",
+  "description": "Interactive voice-enabled school information kiosk",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve",
+    "generate-audio": "node scripts/generate-audio.js"
+  },
+  "keywords": ["kiosk", "voice", "education", "information"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@google-cloud/text-to-speech": "^5.0.0"
+  }
+}

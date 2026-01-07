@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Audio files (generated)
+public/audio/*.mp3
+
+# Environment
+.env
+.env.local
+GOOGLE_APPLICATION_CREDENTIALS.json
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Build
+dist/
+build/
+
+.claude/
+plans/

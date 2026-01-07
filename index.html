@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maya School Information Kiosk</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @keyframes pulse-wave {
+      0%, 100% { transform: scaleY(1); }
+      50% { transform: scaleY(1.5); }
+    }
+    .wave-bar { animation: pulse-wave 1s ease-in-out infinite; }
+  </style>
+</head>
+<body class="bg-gray-50 min-h-screen">
+  <div id="app"></div>
+  <script src="src/data/faqs.js"></script>
+  <script src="src/lib/voice-input.js"></script>
+  <script src="src/lib/voice-output.js"></script>
+  <script src="src/lib/intent-matcher.js"></script>
+  <script src="src/lib/state-manager.js"></script>
+  <script src="src/app.js"></script>
+</body>
+</html>
